@@ -12,21 +12,21 @@ export type Tour = {
 export const TOURS: Tour[] = [
   {
     id: 'north',
-    name: 'North Tour',
-    duration: '3h',
-    stops: 'Playa Buena Vista, Playa Barrigona, Barco Quebrado, Santo Domingo Mountain Ride',
-    prices: { 1: 90, 2: 105 },
+    name: 'Barrigona Discovery (North Tour)',
+    duration: '~2h',
+    stops: 'Mirador Santo Domingo, Playa Buena Vista, Playa Barrigona',
+    prices: { 1: 85, 2: 110 },
   },
   {
     id: 'south',
     name: 'South Tour',
-    duration: '3h30',
-    stops: 'Playa Camaronal, Playa Islita, Estrada Mountain Ride',
-    prices: { 1: 95, 2: 110 },
+    duration: '3h',
+    stops: 'Playa Carrillo, Playa Camaronal, Playa Islita, Mirador Las Ventanas',
+    prices: { 1: 100, 2: 135 },
   },
 ];
 
-/** Départs possibles (heure du Costa Rica) : un tour de ≤ 3h30 doit finir avant la fermeture (16:30). */
+/** Départs possibles (heure du Costa Rica) : un tour de ≤ 3h doit finir avant la fermeture (16:30). */
 export const TOUR_DEPARTURE_HOURS = [8, 9, 10, 11, 12, 13];
 
 /** 13 → { value: "13:00", label: "01:00 PM" } */

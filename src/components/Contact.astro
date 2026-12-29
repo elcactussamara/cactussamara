@@ -1,14 +1,15 @@
 ---
 // Coordonnées de l'agence — à ajuster si besoin (adresse traduite : src/i18n/ui.ts).
-import { useT } from '../i18n';
+import { GOOGLE_MAPS_URL, googleMapsEmbed } from '../data/business';
+import { getLocale, useT } from '../i18n';
 
 const t = useT(Astro.currentLocale);
 const address = t.contact.address;
-const phoneDisplay = '8389 6565';
+const phoneDisplay = '+506 8389 6565';
 const phoneLink = '+50683896565';
-const mapsQuery = encodeURIComponent('El Cactus Scooter Rental Service, Sámara, Guanacaste, Costa Rica');
-const mapsLink = `https://www.google.com/maps/search/?api=1&query=${mapsQuery}`;
-const mapsEmbed = `https://www.google.com/maps?q=${mapsQuery}&z=15&output=embed`;
+// Fiche Google de l'agence (src/data/business.ts)
+const mapsLink = GOOGLE_MAPS_URL;
+const mapsEmbed = googleMapsEmbed(getLocale(Astro.currentLocale));
 ---
 
 <section class="contact" id="contact">

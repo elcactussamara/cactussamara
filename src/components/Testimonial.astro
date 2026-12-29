@@ -2,6 +2,7 @@
 // Avis clients — carrousel.
 // 👉 Pour ajouter un avis : copier un objet dans le tableau ci-dessous.
 //    (Les vrais avis Google de l'agence viennent ici. Un seul est fourni par la maquette.)
+import { GOOGLE_MAPS_URL } from '../data/business';
 import { fill, useT } from '../i18n';
 
 const t = useT(Astro.currentLocale);
@@ -12,21 +13,21 @@ const testimonials = [
       'Your go to ATV rental in Samara. Anthony makes the process easy and enjoyable. Recommended',
     name: 'Tyler Prince',
     location: 'Toronto, Canada',
-    reviewUrl: 'https://www.google.com/maps',
+    reviewUrl: GOOGLE_MAPS_URL, // fiche Google de Cactus (onglet Avis)
   },
   {
     quote:
       "I've rented from El Cactus multiple times. Fast, Friendly, Fair, equipment prices and service. They have even helped me in a time of need.... no charge... no crazy deals... just helped a customer out. Very gracious",
     name: 'Kilroy Was Here',
     location: 'Vancouver, Canada',
-    reviewUrl: 'https://www.google.com/maps',
+    reviewUrl: GOOGLE_MAPS_URL, // fiche Google de Cactus (onglet Avis)
   },
   {
     quote:
       'Thank you so much for this amazing experience! Had a blast and you guys were so easy to work with.',
     name: 'Mariah Hicks',
     location: 'Austin, USA',
-    reviewUrl: 'https://www.google.com/maps',
+    reviewUrl: GOOGLE_MAPS_URL, // fiche Google de Cactus (onglet Avis)
   },
 ];
 ---

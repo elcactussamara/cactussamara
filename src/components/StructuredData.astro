@@ -1,7 +1,8 @@
 ---
 // Données structurées (JSON-LD) : fiche « entreprise locale » lue par Google
 // (adresse, téléphone, horaires, réseaux, tours et prix). Ajoutée aux pages d'accueil.
-// Pas de coordonnées GPS : on ne les a pas (à ajouter si le client les fournit).
+// Coordonnées et lien : fiche Google de l'agence (src/data/business.ts).
+import { GEO, GOOGLE_MAPS_URL } from '../data/business';
 import { TOURS } from '../data/tours';
 import { getLocale, homeHref, useT } from '../i18n';
 
@@ -31,6 +32,8 @@ const business = {
     postalCode: '50205',
     addressCountry: 'CR',
   },
+  geo: { '@type': 'GeoCoordinates', ...GEO },
+  hasMap: GOOGLE_MAPS_URL,
   areaServed: 'Sámara, Guanacaste, Costa Rica',
   openingHoursSpecification: [
     {
@@ -44,8 +47,9 @@ const business = {
   paymentAccepted: 'Cash',
   priceRange: '$$',
   sameAs: [
-    'https://www.instagram.com/elcactus_rental_samara/',
+    'https://www.instagram.com/cactus_samara/',
     'https://www.facebook.com/people/El-Cactus-Services/61585553481709/',
+    GOOGLE_MAPS_URL,
   ],
   // Tours guidés : prix par quad (1 personne) — même source que le formulaire (src/data/tours.ts)
   makesOffer: TOURS.map((tour) => ({
